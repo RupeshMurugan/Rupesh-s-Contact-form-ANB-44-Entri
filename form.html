@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="frm">
+        <Section>
+         <h2>Contact Form</h2>
+    </Section><br>
+    <main>
+        <form class="Fm">
+            <div class="grp">
+                <label>First Name<span>*</span></label>
+                <input type="text" placeholder="Rupesh" required>
+            </div>
+            <div class="grp">
+                <label>Last Name<span>*</span></label>
+                <input type="text" placeholder="Murugan" required>
+            </div>
+            <div class="grp">
+                <label>Mail Id<span>*</span></label>
+                <input type="email" placeholder="example@mail.com" required>
+        
+            </div>
+            <div class="grp">
+                <label>Contact No<span>*</span></label>
+                <input type="tel" maxlength="10" minlength="10" placeholder="Type:98XXXXXX31" required>
+            </div>
+            <div class="grp">
+                <label>Gender</label>
+                <input type="radio" name="Gender" style="margin-right:10px ;">Male &nbsp;&nbsp;&nbsp;
+                <input type="radio" name="Gender" style="margin-right: 10px;">Female
+            </div>
+            <div class="grp">
+                <label for="">Qualification</label>
+                <Select>
+                    <option value="">Choose the Qualification</option>
+                    <option value="">SSLC</option>
+                    <option value="">HSC</option>
+                    <option value="">U-Graduate</option>
+                    <option value="">P-Graduate</option>
+                </Select>
+            </div>
+            <div class="grp">
+                <label for="">Address</label>
+                <textarea name="Address" rows="3"></textarea>
+            </div>
+            <div class="grp">
+                <label>Purpose<span>*</span></label>
+                <select required>
+                    <option value="">Choose the purpose</option>
+                    <option>Project Inquiry</option>
+                    <option value="">Freelancing</option>
+                    <option value="">Job Opportunity</option>
+                    <option value="">Networking/Colloboration</option>
+                    <option value="">Feedback Portfolio</option>
+                    <option value="">Event Invite</option>
+                    <option value="">General Inquiry</option>
+                </select>
+            </div>            
+            <div class="grp">
+                <label for="">File Upload</label>
+                <input type="file"> 
+            </div>     
+
+            <div class="bt">
+                <button>Submit</button>
+                <button>Reset</button>
+            </div>          
+             
+        </form>
+    </main>
+    </div>
+    
+</body>
+</html>
